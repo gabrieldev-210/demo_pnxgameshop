@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>PNX Gameshop · Propuesta de diseño</title>
+  <meta name="description" content="Propuesta de diseño para PNX Gameshop. Precios y productos de ejemplo. No es la web oficial.">
+  <meta name="theme-color" content="#101c33">
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+  <div class="demo-banner" role="note">
+    <div class="container demo-banner__inner">
+      <span class="demo-banner__tag">DEMO</span>
+      <span data-bind="demo-notice">Propuesta de Gabriel Dev, no es la web oficial. Precios y productos de ejemplo</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="inicio">
+    <div class="container site-header__inner">
+      <a class="brand" href="#inicio" aria-label="PNX Gameshop, ir al inicio">
+        <img class="brand__mark" src="./assets/img/pnx-mark.svg" alt="Logo PNX Gameshop" width="62" height="34">
+        <span class="brand__text"><span class="brand__word">GAMESHOP</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#servicios">La tienda</a>
+        <a href="#contacto">Contacto y redes</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--whatsapp btn--small" data-bind-href="ventas-link" target="_blank" rel="noopener noreferrer">
+          WhatsApp<span class="btn__label-long"> Ventas</span>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div>
+          <span class="hero__kicker"><span class="hero__dot" aria-hidden="true"></span> Tienda de videojuegos · Santo Domingo</span>
+          <h1 class="hero__title" id="hero-title">PNX GAMESHOP</h1>
+          <p class="hero__tagline" data-bind="tagline">La mejor experiencia para los jugadores</p>
+          <p class="hero__copy">Tienda física, envíos y soporte para jugadores. Elige lo que te interesa en el catálogo y mándalo directo por WhatsApp.</p>
+          <div class="hero__actions">
+            <a class="btn btn--light" href="#catalogo">Ver catálogo</a>
+            <a class="btn btn--primary" data-bind-href="ventas-link" target="_blank" rel="noopener noreferrer">Escribir a Ventas</a>
+          </div>
+          <div class="hero__meta">
+            <span data-bind="location-short">Calle San Pablo 3 · al lado de Unicaribe, Santo Domingo</span>
+            <span>Envíos a todo Santo Domingo</span>
+            <span>Soporte técnico 24/7</span>
+          </div>
+        </div>
+
+        <aside class="hero__card" aria-label="Productos destacados de ejemplo">
+          <p class="hero__card-title">Destacados de la tienda</p>
+          <ul class="featured-list" id="featured-list"></ul>
+          <a class="hero__card-link" href="#catalogo">Ver todo el catálogo</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="catalogo" aria-labelledby="catalogo-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="catalogo-title">Catálogo</h2>
+            <p class="section__sub" data-bind="catalog-note">Precios aproximados de referencia en RD$ · selecciona lo que te interesa y envía tu pedido directo por WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="catalog__tools">
+          <div class="chips" id="category-chips" role="group" aria-label="Filtrar productos por categoría"></div>
+        </div>
+
+        <div class="product-grid" id="product-grid"></div>
+        <p class="disclaimer" data-bind="disclaimer">Catálogo de muestra con productos y precios aproximados. Confirma disponibilidad y precio final por WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="servicios" aria-labelledby="servicios-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="servicios-title">La tienda</h2>
+            <p class="section__sub">Compra en persona o por WhatsApp, con envíos en la ciudad y ayuda técnica cuando la necesites.</p>
+          </div>
+        </div>
+        <div class="perk-grid" id="perk-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="contacto-title">Contacto y redes</h2>
+            <p class="section__sub">Dos líneas directas: una para pedidos y otra para soporte técnico. También puedes pasar por el local.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-card contact-card--ventas">
+            <span class="contact-card__label">Pedidos y disponibilidad</span>
+            <h3 class="contact-card__title">WhatsApp Ventas</h3>
+            <p class="contact-card__phone" data-bind="ventas-phone">+1 (809) 366-6606</p>
+            <p class="contact-card__text">Envía tu selección del catálogo o consulta por un producto específico.</p>
+            <a class="contact-card__link" data-bind-href="ventas-link" target="_blank" rel="noopener noreferrer">Escribir a Ventas</a>
+          </article>
+
+          <article class="contact-card contact-card--soporte">
+            <span class="contact-card__label">Mantenimiento y ayuda</span>
+            <h3 class="contact-card__title">Soporte técnico 24/7</h3>
+            <p class="contact-card__phone" data-bind="soporte-phone">+1 (849) 653-9622</p>
+            <p class="contact-card__text">Dudas con tu consola, taller y acompañamiento técnico a cualquier hora.</p>
+            <a class="contact-card__link" data-bind-href="soporte-link" target="_blank" rel="noopener noreferrer">Escribir a Soporte</a>
+          </article>
+
+          <article class="contact-card contact-card--tienda">
+            <span class="contact-card__label">Tienda física</span>
+            <h3 class="contact-card__title">Visítanos</h3>
+            <p class="contact-card__phone" data-bind="tienda-phone">+1 (809) 384-6595</p>
+            <p class="contact-card__text" data-bind="address">Calle San Pablo No. 3, al lado de Unicaribe (Plaza Universitaria Caribe), Distrito Nacional, Santo Domingo, República Dominicana</p>
+            <a class="contact-card__link" data-bind-href="maps-link" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>
+          </article>
+        </div>
+
+        <div class="contact__bottom">
+          <div>
+            <p class="contact__block-title">Síguenos</p>
+            <div class="socials">
+              <a class="social-link" data-bind-href="instagram-link" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a class="social-link" data-bind-href="facebook-link" target="_blank" rel="noopener noreferrer">Facebook</a>
+              <a class="social-link" data-bind-href="tiktok-link" target="_blank" rel="noopener noreferrer">TikTok</a>
+              <a class="social-link" data-bind-href="youtube-link" target="_blank" rel="noopener noreferrer">YouTube</a>
+              <a class="social-link" data-bind-href="maps-link" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+            </div>
+          </div>
+          <p class="contact__hours" data-bind="hours-note">Horario de referencia: L–V y domingos · confirma horario actual por WhatsApp</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <a class="brand brand--light" href="#inicio" aria-label="PNX Gameshop, volver arriba">
+        <img class="brand__mark" src="./assets/img/pnx-mark.svg" alt="" width="62" height="34">
+        <span class="brand__word">GAMESHOP</span>
+      </a>
+      <p class="footer__text" data-bind="demo-notice">Propuesta de Gabriel Dev, no es la web oficial. Precios y productos de ejemplo</p>
+      <p class="footer__text">Santo Domingo, República Dominicana · <span data-bind="tagline">La mejor experiencia para los jugadores</span></p>
+    </div>
+  </footer>
+
+  <div class="order-bar" id="order-bar" hidden>
+    <div class="order-detail" id="order-detail" hidden>
+      <p class="order-detail__title">Tu pedido</p>
+      <ul class="order-list" id="order-list"></ul>
+      <div class="field">
+        <label class="field__label" for="order-note" id="order-note-label">Nota para la tienda (opcional)</label>
+        <textarea class="field__input" id="order-note" rows="2" placeholder="Ej.: disponibilidad, color, forma de entrega..."></textarea>
+      </div>
+    </div>
+    <div class="order-bar__pill">
+      <p class="order-bar__summary" id="order-summary"></p>
+      <button class="order-bar__link" id="order-detail-toggle" type="button" aria-expanded="false" aria-controls="order-detail">Ver detalle</button>
+      <button class="order-bar__link order-bar__link--muted" id="order-clear" type="button">Limpiar</button>
+      <a class="btn btn--whatsapp btn--small" id="order-send" data-bind-href="ventas-link" target="_blank" rel="noopener noreferrer">Enviar</a>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./assets/js/main.js"></script>
+</body>
+</html>
